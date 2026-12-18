@@ -1,0 +1,12 @@
+﻿心动火力 3D  /  小芒果er
+
+解压后双击「心动火力3D.html」，推荐用支持 WebGL 2 的 Chrome 或 Edge 打开。单独复制这个 HTML 也能离线玩。
+WASD 或方向键移动，自动瞄准射击，空格冲刺，Esc 暂停。拾取晶石，升级时选择强化，生存两分钟后击败女王。
+在「角色展示」里拖动旋转，滚轮缩放，可切换灰模。
+
+用 Blender 4.5 打开「小芒果er.blend」，播放第 1 到 96 帧预览披肩发。游戏中的发束摆动由 game.js 实时计算。
+
+重新构建
+在 source 目录中运行 npm install，再运行 npm run build。需要 Node.js 和首次安装依赖的网络连接。构建会覆盖上一级的游戏 HTML。
+source/actors.glb 是游戏使用的模型。编辑 .blend 后需要重新导出 GLB，并保留原有分组和发束命名。
+model.py 是建模脚本。在 source 目录中用 blender -b --factory-startup -P model.py 运行会重新生成 actors.glb 和当前目录下的 .blend。请先备份手工修改。
